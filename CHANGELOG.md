@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [v26.11.30_Build1603] - 2026-11-30
+
+### Added
+
+- 新增住房公积金数据对标与业务建模两项独立技能，依据 JGJ/T 320-2026。仓库现有 35 项技能。
+- 数据对标包可按字段名、拼音代码或八位标识符查找正文位置，提供 97 个有条件必选项的核验提示及 101 张引用码表的索引。前言记载 636 项，按正文 30 张表去重得到 644 个标识符，导读保留两种统计口径。
+- 业务建模包提供附录 C 的 28 张示例表及其组合键，并用合成案例演示共同借款去重、归集冲账和银行结算关联。
+
 ## [v26.11.06_Build2157] - 2026-11-06
 
 ### Added
@@ -76,3 +84,5 @@
 [v26.11.06_Build1906]: https://github.com/MuYiYong/onto-skills/compare/v26.11.06_Build0721...v26.11.06_Build1906
 
 [v26.11.06_Build2157]: https://github.com/MuYiYong/onto-skills/compare/v26.11.06_Build1906...v26.11.06_Build2157
+
+[v26.11.30_Build1603]: https://github.com/MuYiYong/onto-skills/compare/v26.11.06_Build2157...v26.11.30_Build1603

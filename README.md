@@ -25,7 +25,7 @@ tests/ + scripts/  仅开发验证
 
 ## Skills
 
-共 33 项：7 项通用方法、26 项行业技能。按金融、电力、制造、物流、医疗、零售、网络安全、建筑、环境监测和教育十个行业，将相关知识、标准本体与业务场景集中列出；每项均可独立安装，也可按任务组合使用。
+共 35 项，其中通用方法 7 项，行业技能 28 项。按金融、电力、制造、物流、医疗、零售、网络安全、建筑、环境监测和教育十个行业，将相关知识、标准本体与业务场景集中列出；每项均可独立安装，也可按任务组合使用。
 
 ### 通用方法（Core）
 
@@ -46,6 +46,8 @@ tests/ + scripts/  仅开发验证
 | 行业知识 | [finance-domain-knowledge](skills/finance/finance-domain-knowledge/SKILL.md) | 金融概念及角色边界 |
 | 标准本体 | [fibo-ontology](skills/finance/fibo-ontology/SKILL.md) | FIBO 裁剪、扩展、映射与版本 |
 | 业务建模 | [banking-business-model](skills/finance/banking-business-model/SKILL.md) | 银行业务流程和实体关系 |
+| 数据标准 | [housing-provident-fund-data-standard](skills/finance/housing-provident-fund-data-standard/SKILL.md) | 住房公积金字段查找、数据字典对标与码表核验 |
+| 业务建模 | [housing-provident-fund-modeling](skills/finance/housing-provident-fund-modeling/SKILL.md) | 公积金主体与账户身份、合同、业务明细和银行结算关联 |
 | 风险知识 | [credit-risk-knowledge](skills/finance/credit-risk-knowledge/SKILL.md) | 信用风险口径与时序关联 |
 | 业务场景 | [multi-lending-detection](skills/scenarios/multi-lending-detection/SKILL.md) | 多机构有效贷款与共债关联 |
 | 业务场景 | [fraud-network-modeling](skills/scenarios/fraud-network-modeling/SKILL.md) | 证据网络、风险链路与复核假设 |
@@ -123,6 +125,7 @@ tests/ + scripts/  仅开发验证
 | --- | --- | --- |
 | 本体方法 | [W3C OWL 2](https://www.w3.org/TR/2012/REC-owl2-syntax-20121211/)，2012-12-11 Recommendation | 语义解释；图设计方法为项目整理 |
 | 金融 | [FIBO](https://spec.edmcouncil.org/fibo/)，固定仓库修订；[Basel CRE36](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/36/inforce/2023-01-01/published/2022-12-08) | 类/属性及信贷背景；[来源](knowledge/finance/standards/sources.json)，各本体版本分开记录 |
+| 住房公积金 | 住房城乡建设部 JGJ/T 320-2026，自 2026-09-30 实施 | 8 个主题、字段与码表索引、附录 C 表结构应用。[标准导读](knowledge/finance/housing-provident-fund/standards/standard-map.md) |
 | 监管报送 | [监管统计管理办法](https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=1089714&itemId=861&generaltype=1)，2022年第10号；[BCBS239](https://www.bis.org/publ/bcbs239.htm)，2013；[XBRL2.1](https://www.xbrl.org/Specification/XBRL-2.1/REC-2003-12-31/XBRL-2.1-REC-2003-12-31%2Bcorrected-errata-2013-02-20.html) | 制度/质量/事实语义；[来源](knowledge/finance/regulatory/standards/sources.json)，具体模板另定 |
 | 关联交易 | [2025年关联交易管理办法修正](https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1209888&generaltype=0&itemId=928)；[企业会计准则第36号](https://kjs.mof.gov.cn/zt/kjzzss/kuaijizhunzeshishi/200806/t20080618_46245.htm) | 监管和会计口径分开；[来源](knowledge/finance/related-parties/standards/sources.json) |
 | 电力 | [IEC61970-301:2020](https://webstore.iec.ch/en/publication/62698) / AMD1:2022；[CGMES3.0](https://www.entsoe.eu/data/cim/cim-for-grid-models-exchange/) | 已取得CGMES3正式RDFS/SHACL，核对类/字段/基数；IEC付费正文未取得，客户/停电政策为非标准建模；[来源](knowledge/electric-power/standards/sources.json) |
@@ -141,7 +144,7 @@ tests/ + scripts/  仅开发验证
 
 单个 Skill 的安装单位是其完整目录。例如在仓库根目录将 `skills/core/ontology-modeling/` 复制到 Codex 用户 `~/.agents/skills/`，保留 references、examples 和 LICENSE，然后用 `$ontology-modeling` 调用。目录已存在时先检查管理方式和本地修改；项目级可放 `.agents/skills/`。
 
-CC-Switch 使用 Skills → Add Skill → Install from ZIP 导入本地包并同步到 Codex；Linux 4.0.25 的既有原生验收覆盖此前27项包的安装、同步、开关与卸载；新增六项尚未做原生验收。在 ⋯ → Manage repositories 可添加仓库根 URL `https://github.com/MuYiYong/onto-skills`、分支 main；仓库 GUI 安装/升级尚未单独验证。逐项路径、更新、卸载与版本差异见 [安装指南](docs/installation-guide.md)。
+CC-Switch 使用 Skills → Add Skill → Install from ZIP 导入本地包并同步到 Codex；Linux 4.0.25 的既有原生验收覆盖此前27项包的安装、同步、开关与卸载；其余八项尚未做 CC-Switch 原生验收。在 ⋯ → Manage repositories 可添加仓库根 URL `https://github.com/MuYiYong/onto-skills`、分支 main；仓库 GUI 安装/升级尚未单独验证。逐项路径、更新、卸载与版本差异见 [安装指南](docs/installation-guide.md)。
 
 [Release](https://github.com/MuYiYong/onto-skills/releases/latest) 提供独立 ZIP、组合 ZIP、发布清单和 SHA-256；具体包含项以该版本发布清单为准。上表每项均可从仓库复制完整目录使用，解压后仍是普通 Skill 目录。
 

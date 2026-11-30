@@ -123,7 +123,9 @@
       "skills/industries/environmental-monitoring-domain-knowledge/LICENSE",
       "skills/scenarios/observation-quality-assessment/LICENSE",
       "skills/industries/education-domain-knowledge/LICENSE",
-      "skills/scenarios/learning-credential-verification/LICENSE"
+      "skills/scenarios/learning-credential-verification/LICENSE",
+      "skills/finance/housing-provident-fund-data-standard/LICENSE",
+      "skills/finance/housing-provident-fund-modeling/LICENSE"
     ]
   },
   {
@@ -550,6 +552,39 @@
     "source": "examples/education/cq-trace.json",
     "copies": [
       "skills/scenarios/learning-credential-verification/examples/cq-trace.json"
+    ]
+  },
+  {
+    "source": "knowledge/finance/housing-provident-fund/standards/field-index.tsv",
+    "copies": [
+      "skills/finance/housing-provident-fund-data-standard/references/field-index.tsv",
+      "skills/finance/housing-provident-fund-modeling/references/field-index.tsv"
+    ]
+  },
+  {
+    "source": "knowledge/finance/housing-provident-fund/standards/sources.json",
+    "copies": [
+      "skills/finance/housing-provident-fund-data-standard/references/sources.json",
+      "skills/finance/housing-provident-fund-modeling/references/sources.json"
+    ]
+  },
+  {
+    "source": "knowledge/finance/housing-provident-fund/standards/standard-map.md",
+    "copies": [
+      "skills/finance/housing-provident-fund-data-standard/references/standard-map.md",
+      "skills/finance/housing-provident-fund-modeling/references/standard-map.md"
+    ]
+  },
+  {
+    "source": "knowledge/finance/housing-provident-fund/standards/table-index.tsv",
+    "copies": [
+      "skills/finance/housing-provident-fund-modeling/references/table-index.tsv"
+    ]
+  },
+  {
+    "source": "knowledge/finance/housing-provident-fund/standards/codebook-index.tsv",
+    "copies": [
+      "skills/finance/housing-provident-fund-data-standard/references/codebook-index.tsv"
     ]
   }
 ]

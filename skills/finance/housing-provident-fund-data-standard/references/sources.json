@@ -1,0 +1,40 @@
+{
+  "id": "housing-provident-fund-sources",
+  "name": "住房公积金基础数据标准来源",
+  "version": "1.0",
+  "source_ids": [
+    "jgj-t-320-2026",
+    "mohurd-2026-120"
+  ],
+  "license": "MIT（原创整理），第三方来源保留原有权利",
+  "updated_at": "2026-11-30",
+  "scope": "JGJ/T 320-2026 的版本、数据项、代码表及数据库表示例",
+  "authority": "项目编制的来源索引，正文以部公告附件为据",
+  "classification": "project-curated",
+  "sources": [
+    {
+      "id": "jgj-t-320-2026",
+      "name": "住房公积金基础数据标准（公告附件）",
+      "uri": "https://www.mohurd.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6BJ6yM%2FAU1LVtmOVIvNjcur9Z2NCybbRhY%2FSqTRIkRGX9cJ2bb2Sv4mnW0rMJpDY%2Bvt98wfkVSpfVnlrDG95FwSxBx9LRR6p7EQmsIH2QVRNvyE%2FlwXEQaEJC3iln9uAz1XAkWY6K4Zj2mwMgPvXw2o%3D&fileName=%E4%BD%8F%E6%88%BF%E5%85%AC%E7%A7%AF%E9%87%91%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE%E6%A0%87%E5%87%86.pdf",
+      "version": "JGJ/T 320-2026",
+      "publisher": "中华人民共和国住房和城乡建设部",
+      "license": "第三方来源，未核实再分发许可。本项目随包提供索引与原创解释。",
+      "retrieved_at": "2026-11-30",
+      "scope": "前言，1–11 章，附录 A、B、C。附件 SHA-256 及页码对应见本目录标准导读。",
+      "authority": "住房城乡建设部发布的行业标准及公告",
+      "kind": "official-standard"
+    },
+    {
+      "id": "mohurd-2026-120",
+      "name": "住房城乡建设部关于发布行业标准《住房公积金基础数据标准》的公告",
+      "uri": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_fb0f605d9f244b8fa6478aad50ea6d4b.html",
+      "version": "住房城乡建设部公告 2026 年第 120 号，2026-08-31",
+      "publisher": "中华人民共和国住房和城乡建设部",
+      "license": "第三方来源，未核实再分发许可。本项目随包提供索引与原创解释。",
+      "retrieved_at": "2026-11-30",
+      "scope": "标准编号、实施日期及 2014 版废止时间。",
+      "authority": "住房城乡建设部发布的行业标准及公告",
+      "kind": "official-standard"
+    }
+  ]
+}

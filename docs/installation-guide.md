@@ -1,6 +1,6 @@
 # 安装与更新
 
-安装单元是含 SKILL.md 的完整目录；不能只复制入口文件。仓库提供33项，逐项路径见下表。从 [GitHub 仓库](https://github.com/MuYiYong/onto-skills) 或 [Release](https://github.com/MuYiYong/onto-skills/releases/latest) 获取资产；Release 内容以具体版本的发布清单为准，不据源码目录推定已发布。ZIP使用普通目录并附SHA-256。
+安装单元是含 SKILL.md 的完整目录；不能只复制入口文件。仓库提供35项，逐项路径见下表。从 [GitHub 仓库](https://github.com/MuYiYong/onto-skills) 或 [Release](https://github.com/MuYiYong/onto-skills/releases/latest) 获取资产；Release 内容以具体版本的发布清单为准，不据源码目录推定已发布。ZIP使用普通目录并附SHA-256。
 
 ## Codex CLI
 
@@ -33,6 +33,8 @@ test ! -e "$HOME/.agents/skills/ontology-modeling" && cp -R skills/core/ontology
 | finance-domain-knowledge | skills/finance/finance-domain-knowledge |
 | fibo-ontology | skills/finance/fibo-ontology |
 | banking-business-model | skills/finance/banking-business-model |
+| housing-provident-fund-data-standard | skills/finance/housing-provident-fund-data-standard |
+| housing-provident-fund-modeling | skills/finance/housing-provident-fund-modeling |
 | credit-risk-knowledge | skills/finance/credit-risk-knowledge |
 | multi-lending-detection | skills/scenarios/multi-lending-detection |
 | fraud-network-modeling | skills/scenarios/fraud-network-modeling |
@@ -62,7 +64,7 @@ test ! -e "$HOME/.agents/skills/ontology-modeling" && cp -R skills/core/ontology
 | education-domain-knowledge | skills/industries/education-domain-knowledge |
 | learning-credential-verification | skills/scenarios/learning-credential-verification |
 
-新增建筑、环境监测和教育的六项可按完整目录复制；此前27项原生证据不覆盖这六项。
+住房公积金、建筑、环境监测和教育的八项均可按完整目录复制。原生安装记录覆盖此前的 27 项。
 
 ## CC-Switch
 

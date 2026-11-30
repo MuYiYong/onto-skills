@@ -1,0 +1,29 @@
+表号	附录C分类	示例表名	起始印刷页	标为M/PK的数据项代码（按原表顺序）
+C.2.1	个人主数据	个人信息	233	ZXBH + ZJLX + ZJHM
+C.2.2	个人主数据	个人账户信息	234	ZXBH + GRZH + GJJZHLX
+C.2.3	个人主数据	借款人信息	236	ZXBH + JKHTBH + JKRZJLX + JKRZJHM
+C.2.4	个人主数据	个人住房贷款借款合同信息	236	ZXBH + JKHTBH
+C.2.5	个人主数据	个人住房贷款账户信息	237	ZXBH + JKHTBH + GRDKZH
+C.3.1	个人变动数据	个人业务明细信息	239	ZXBH + GRZH + GJJZHLX + YWLSH + JZRQ
+C.3.2	个人变动数据	个人账户冻结明细信息	240	ZXBH + GRZH + GJJZHLX + YWFSRQ + YWLSH
+C.3.3	个人变动数据	个人住房贷款业务明细信息	240	ZXBH + JZRQ + GRDKZH + DQQC + YWLSH
+C.3.4	个人变动数据	个人住房贷款逾期登记信息	241	ZXBH + GRDKZH + YQQC
+C.4.1	单位主数据	单位信息	242	ZXBH + DWID
+C.4.2	单位主数据	单位账户信息	243	ZXBH + DWZH + GJJZHLX
+C.5.1	单位变动数据	单位业务明细信息	244	ZXBH + DWZH + GJJZHLX + YWLSH + JZRQ
+C.6.1	房屋数据	项目楼盘信息	245	ZXBH + XMID
+C.6.2	房屋数据	预售许可证信息	246	ZXBH + YSXKZBH
+C.6.3	房屋数据	房屋基本信息	246	ZXBH + FWID
+C.6.4	房屋数据	房屋交易信息	247	ZXBH + FWID + FWJYID
+C.6.5	房屋数据	房屋权利信息	248	ZXBH + FWID + QLRZJLX + QLRZJHM + DJRQ
+C.7.1	共享数据	报税信息	249	ZXBH + JKRZJLX + JKRZJHM + JKHTBH
+C.8.1	担保数据	担保保证信息	250	ZXBH + JKHTBH + DBHTBH
+C.8.2	担保数据	担保抵押信息	250	ZXBH + JKHTBH + DBHTBH
+C.8.3	担保数据	担保质押信息	251	ZXBH + JKHTBH + DBHTBH
+C.9.1	其他数据	灵活就业人员缴存使用协议信息	251	ZXBH + GRZH
+C.9.2	其他数据	会计汇总报	252	ZXBH + BBQC
+C.9.3	其他数据	政策信息	254	ZXBH
+C.9.4	其他数据	黑名单信息	255	ZXBH + BLJLID + ZJLX + ZJHM
+C.10.1	银行专户数据	银行专户信息	256	ZXBH + YHZHHM + YHDM
+C.10.2	银行专户数据	定期存款明细信息	257	ZXBH + YWLSH + DQCKBH
+C.10.3	银行专户数据	国债明细信息	257	ZXBH + YWLSH + GZBH
